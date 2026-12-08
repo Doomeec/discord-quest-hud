@@ -1,7 +1,12 @@
-> [!NOTE]
-> **🚀 v1.1 Update Released (Bugfixes & Stability)**
-> Fixed background & donate GIFs, collapsed-to-expanded transitions across all shapes, UI/theme glitches, and quest automation reliability.
-> [Read full changelog →](https://github.com/Doomeec/discord-quest-hud/releases/tag/v1.1)
+<div align="center">
+
+[![Orakel v2.0](https://img.shields.io/badge/UPDATE-ORAKEL_v2.0_IS_OUT-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Doomeec/discord-quest-hud/releases/tag/v2.0)
+
+🚀 **Orakel v2.0** (formerly Task Control Panel) is out now — **[Download Release v2.0](https://github.com/Doomeec/discord-quest-hud/releases/tag/v2.0)**  
+🚀 Вышло обновление **Orakel v2.0** (бывший Task Control Panel) — **[Скачать Релиз v2.0](https://github.com/Doomeec/discord-quest-hud/releases/tag/v2.0)**
+
+</div>
+
 
 # 🎮 Discord Quest Control Panel (HUD & Automation)
 
@@ -155,10 +160,7 @@ of Service. Use at your own discretion.
 
 # 🎮 Discord Quest Control Panel (HUD & Automation) (гайд для русскоязычных)
 
-> [!NOTE]
-> **🚀 Вышло обновление v1.1 (Багфиксы и стабильность)**
-> Исправлены гифки (фон и донат), разворачивание из свёрнутого режима на всех формах, баги интерфейса/тем и стабильность работы квестов.
-> [Полный список изменений →](https://github.com/Doomeec/discord-quest-hud/releases/tag/v1.1)
+> 
 > 
 Модульный и многофункциональный оверлей (HUD) и инструмент автоматизации для прохождения Discord Quests с интерактивной визуализацией, настраиваемыми макетами, звуковыми эффектами и кибер-голосовым сопровождением.
 
